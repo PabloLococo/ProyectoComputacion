@@ -1,0 +1,75 @@
+/* src/Header.css */
+.main-header {
+  background-color: #111; /* Un poco más oscuro que el fondo */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  position: sticky; /* Se queda pegado arriba al hacer scroll */
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-item {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.nav-item:hover {
+  color: var(--accent-blue);
+}
+
+.btn-logout-header {
+  background-color: #2a2a2a;
+  color: var(--text-secondary);
+  border: 1px solid #444;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-logout-header:hover {
+  background-color: var(--accent-red);
+  color: white;
+  border-color: var(--accent-red);
+}
+/* Botón de Login (Estilo Outline/Borde) */
+.btn-login-header {
+  background-color: transparent;
+  color: var(--accent-blue); /* Usa la variable azul que definimos */
+  border: 2px solid var(--accent-blue);
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-right: 10px; /* Un poco de espacio antes del botón de salir */
+  text-decoration: none; /* Quita el subrayado del link */
+  display: inline-block;
+}
+
+.btn-login-header:hover {
+  background-color: var(--accent-blue);
+  color: white;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5); /* Resplandor azul */
+}
